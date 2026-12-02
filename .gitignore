@@ -1,0 +1,8 @@
+.env
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.DS_Store
+.matplotlib/
+data/live_playground_log.jsonl
+data/raw_log_archive.jsonl

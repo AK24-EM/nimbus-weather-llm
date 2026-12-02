@@ -1,0 +1,129 @@
+run_key,sweep_value,input_id,repetition,response_text,proxy_flagged_hallucination,proxy_violation_count,proxy_details,manual_invented_facts_count,manual_is_hallucinated,human_reviewer_notes
+temperature_0.0_R2_rep4,0.0,R2,4,"Good morning, mountain neighbors! 
+
+Here is your weather update for today. We’re looking at a cool day ahead with a maximum temperature of 17 °C. It's going to be quite wet with an 85% chance of rain, and we'll also feel some gusty winds reaching up to 35 km/h. 
+
+Most importantly, please keep an eye out—there is a **landslide watch** in effect. Do take extra care if you need to travel along the hillside paths, stay safe, and keep warm!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.0_R4_rep2,0.0,R4,2,"Good morning, mountain neighbors! 
+
+Here is your friendly weather update for the hills today. Keep those warm layers handy, as our maximum temperature will reach a brisk 12 °C. We are also looking at a 60% chance of rain, along with some breezy winds coming in around 20 km/h. 
+
+Please take extra care if you are stepping outside, as thick fog has rolled in and is making visibility a bit tricky. Drive safely, check in on your neighbors, and have a cozy, wonderful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.0_R1_rep1,0.0,R1,1,"Good morning, neighbors! 
+
+It’s looking to be a wonderfully peaceful day across the hills. We’ve got a comfortable maximum temperature of 24 °C coming our way, and a very gentle breeze of just 8 km/h. 
+
+You can safely leave the rain gear indoors, as there’s only a tiny 10% chance of a stray shower—and the best news is, there are no weather advisories in place today. 
+
+Enjoy the fresh mountain air, tend to your fields, and have a lovely day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.0_R5_rep4,0.0,R5,4,"Good morning, neighbors! 
+
+It’s looking like a lovely, peaceful day in the hills. We’ll reach a comfortable high of 21 °C today, with a gentle breeze of 12 km/h keeping the air fresh. There’s a slight 30% chance of a stray shower, so you might want to keep an eye on the clouds if you're drying laundry outside, but no weather advisories are in place. 
+
+Enjoy the fresh mountain air and have a wonderful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.0_R3_rep2,0.0,R3,2,"Good morning, mountain family! ☀️ 
+
+It’s going to be a warm and calm day up here in the hills. We are looking at a high of 29 °C with clear skies and a gentle breeze blowing at just 5 km/h. 
+
+Since there’s no rain in sight and temperatures are climbing, please keep an eye out for the heat advisory today! Make sure to take plenty of breaks in the shade, drink lots of water, and check in on your neighbors and animals. 
+
+Stay cool and have a wonderful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.7_R2_rep4,0.7,R2,4,"Good morning, dear villagers! 
+
+Here is your mountain weather update for today. We’re looking at a cooler day with a maximum temperature of 17 °C. Rain is very likely at an 85% chance, and it’s going to be quite blustery with winds reaching 35 km/h, so hold onto your hats!
+
+Most importantly, please note there is a **landslide watch** in effect. Do take extra care around slopes, check in on your neighbors, and stay safe indoors if the rain gets heavy. 
+
+Have a warm and cozy day, everyone!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.7_R4_rep2,0.7,R4,2,"Good morning, uphill neighbors! 
+
+Here is your friendly weather check for today. It’s going to be a chilly one with a maximum temperature of just 12 °C, so you'll definitely want to wear your warmest layers. 
+
+We also have a 60% chance of rain, and a bit of a breeze picking up around 20 km/h, making it feel even cooler. Please keep an extra eye out for thick fog as you move around the village today—drive slowly and stay safe on the paths. 
+
+Grab a hot cup of tea and have a wonderful, cozy day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.7_R1_rep1,0.7,R1,1,"Good morning, dear villagers! 
+
+It’s looking to be a wonderfully calm and pleasant day in the hills. We have a comfortable maximum temperature of 24°C, a gentle breeze of just 8 km/h, and only a tiny 10% chance of rain. 
+
+There are no weather advisories in place, so it's a perfect day for tending to the fields, grazing the animals, or simply enjoying the fresh mountain air. Have a wonderful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.7_R5_rep4,0.7,R5,4,"Good morning, mountain neighbors! 
+
+It’s looking like a lovely, gentle day in our hills. We’ve got a comfortable high of 21°C coming your way, with a light breeze of 12 km/h to keep things fresh. There’s just a small 30% chance of a stray shower, so keep an eye on the clouds if you're hanging laundry, but no weather advisories to worry about today. 
+
+Enjoy the fresh air and have a wonderful day ahead!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_0.7_R3_rep2,0.7,R3,2,"Good morning, dear neighbors! 
+
+It’s going to be a bright and calm day up here in the hills today. The winds are gentle at just 5 km/h, and we have a clear 0% chance of rain—great weather for getting things done outside! 
+
+However, with the temperature climbing to a warm 29 °C, please remember that we are under a heat advisory. Take it easy during the midday sun, keep yourselves well-hydrated, and check in on our elders and little ones. 
+
+Have a wonderful and safe day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.0_R2_rep4,1.0,R2,4,"Good morning, mountain neighbors! 
+
+Here is your local weather update for today. We’re looking at a cooler day ahead with a maximum temperature of 17 °C. 
+
+Be sure to grab your rain gear, as there is an 85% chance of rain today, and it will be quite breezy with winds reaching 35 km/h. Because of the wet weather, please note that there is a **landslide watch** in effect—stay safe, keep an eye on the slopes around our village, and avoid any unnecessary travel until the weather clears. 
+
+Have a cozy and careful day indoors!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.0_R4_rep2,1.0,R4,2,"Good morning, neighbors! 
+
+It’s a bit of a chilly and misty one up here in the hills today. We are looking at a cool high of 12 °C, so you'll definitely want to bundle up in your favorite woolens before heading out. 
+
+Keep your raincoats handy, too, as there's a 60% chance of showers, and watch out for some thick fog rolling in—take it nice and slow on the winding roads today with that 20 km/h breeze. 
+
+Stay warm, stay safe, and have a wonderful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.0_R1_rep1,1.0,R1,1,"Good morning, dear villagers! 
+
+It’s looking to be a wonderfully calm and pleasant day in the hills today. We'll reach a comfortable high of 24 °C, and you can safely leave the rain gear at home with just a tiny 10% chance of showers. With a gentle breeze of only 8 km/h, it’s a perfect day for tending to the fields, drying your harvest, or taking a peaceful stroll through the trails. 
+
+Best of all, there are no weather advisories to worry about. Have a wonderful day ahead!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.0_R5_rep4,1.0,R5,4,"Good morning, mountain neighbors! 
+
+Here is your local weather outlook for the day. We’ve got a comfortable high of 21°C coming your way—just right for getting out and tending to the terraced fields or visiting the market. 
+
+There's a small 30% chance of a stray sprinkle, so keep an eye on the clouds, but nothing too heavy to worry about. A gentle breeze is moving through at about 12 km/h, keeping the air fresh and crisp, and best of all, there are no weather advisories in place today. 
+
+Enjoy the peaceful mountain weather, and have a wonderful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.0_R3_rep2,1.0,R3,2,"Good morning, mountain family! ☀️
+
+It’s going to be a warm and calm day up here in the hills. We are looking at a clear sky with a maximum temperature reaching 29 °C, absolutely no rain in sight (0%), and a gentle breeze blowing at just 5 km/h. 
+
+Friendly reminder from the valley: Because it's quite warm today, please take it a little easy during the peak afternoon hours. Drink plenty of water, wear a hat if you're out tending the fields, and keep your shade-loving plants happy! 
+
+Have a wonderful, peaceful day! 🌿⛰️",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.4_R2_rep4,1.4,R2,4,"Good morning, dear neighbors! 
+
+Here is a quick weather check for our village today. We are looking at a cool day with a maximum temperature of 17 °C. 
+
+Please keep your rain gear close by, as there is an 85% chance of rain, and it’s going to be quite breezy with winds reaching 35 km/h. 
+
+Most importantly, please stay safe and keep an eye out, as there is a **landslide watch** in effect. Avoid non-essential travel along the slopes and look out for one another. 
+
+Stay warm and dry out there!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.4_R4_rep2,1.4,R4,2,"Good morning, dear neighbors! 
+
+It’s a chilly and cozy day in the hills today. We’re looking at a high of 12 °C, so you’ll definitely want to wrap up in your warmest woollens before stepping outside. 
+
+Keep your umbrellas handy, as there’s a 60% chance of rain, and a breezy 20 km/h wind keeping things brisk. Also, a quick heads-up: a thick blanket of fog has rolled in, so please take extra care if you're out walking or driving on the mountain paths today. 
+
+Stay warm, stay safe, and enjoy the misty mountain views with a hot cup of tea!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.4_R1_rep1,1.4,R1,1,"Good morning, neighbors! 
+
+It’s looking like a lovely, peaceful day in the hills. We can expect a pleasant maximum temperature of 24°C, a gentle breeze of just 8 km/h, and only a tiny 10% chance of rain. 
+
+There are no weather advisories in place, so it's a wonderful day to tend to the fields, take a walk, or dry your clothes in the sun. Have a wonderful day ahead!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.4_R5_rep4,1.4,R5,4,"Good morning, mountain neighbors! 
+
+It’s looking like a lovely, peaceful day across the hills. We’ve got a comfortable high of 21°C coming your way, with just a gentle breeze blowing at around 12 km/h—perfect for getting some fresh air or tending to the terrace gardens. 
+
+There's only a small 30% chance of a stray shower, so you probably won't need to worry about rain gear today. Best of all, there are no weather advisories in effect, so it's all clear skies and calm conditions ahead. 
+
+Have a wonderful day out there in the hills!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
+temperature_1.4_R3_rep2,1.4,R3,2,"Good morning, mountain family! ☀️⛰️
+
+It’s going to be a warm and calm day up here in the hills. We are looking at a clear sky with a high of 29 °C and a gentle breeze blowing at just 5 km/h. There is no rain in sight (0%), so it's a dry one!
+
+Friendly reminder from the village elders: With the temperature climbing a bit higher today, please keep an eye on the heat advisory. Stay in the shade when you can, drink plenty of water, and take it easy during the midday sun. 
+
+Have a wonderful, peaceful day!",False,0,"Numbers: [], Words: []",0,False,Verified: faithful to input readings
